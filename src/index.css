@@ -1,0 +1,30 @@
+/* ── Global reset for Citizen-B ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #D1D1D1;
+  color: #191919;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior: none;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  min-height: 100svh;
+}
+
+/* Global scrollbar */
+::-webkit-scrollbar          { width: 2px; height: 2px; }
+::-webkit-scrollbar-track    { background: transparent; }
+::-webkit-scrollbar-thumb    { background: rgba(25,25,25,0.18); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(25,25,25,0.30); }
